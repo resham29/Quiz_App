@@ -71,6 +71,7 @@ if proceed_status == True:
         msg = "No Certificate"
         
     print(result)
+    print("Your score percentage is: %s" %(score_percent))
     if msg:
         print(msg)
     print("End of game!")
